@@ -28,12 +28,7 @@ I build AI-integrated backends and ML systems tuned for real-world tradeoffs, no
 
 - **[Customer Churn Prediction](https://github.com/deepayan-chakravarti/churn-prediction)** : Cost-sensitive churn model with SHAP explainability, deployed via Streamlit.
 - **[TaskPulse](https://github.com/deepayan-chakravarti/TaskPulse)** : WhatsApp-native task manager built on the Claude API; cut inference costs by 50% via model routing.
-- **SecureWipeGUI** : Cross-platform secure data-wiping app, built for Smart India Hackathon 2025.
+- **[SecureWipeGUI](https://github.com/deepayan-chakravarti/SecureWipeGUI)** : Cross-platform secure data-wiping app, built for Smart India Hackathon 2025.
 - **Staarvani** : Automated email engagement backend with a real-time analytics dashboard.
 
 ---
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=deepayan-chakravarti&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepayan-chakravarti&layout=compact&theme=dark&hide_border=true" />
-</p>
